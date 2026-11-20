@@ -1,4 +1,4 @@
-# BBs Site Template
+# BBs Site-basis
 
 Starter-template voor alle BBs HTML-sites: semantische HTML5, één centraal CSS-bestand met design tokens en BEM-classes, en maximale omzetsnelheid richting WordPress/CrocoBuilder.
 
