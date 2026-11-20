@@ -78,7 +78,7 @@ Dit bestand is de bron van waarheid voor alle AI-tools die aan deze repo werken 
 ## Wettelijke footer en privacy
 
 - De footer bevat altijd bedrijfsnaam, vestigingsadres, e-mail, KvK-nummer en btw-identificatienummer, plus een link naar de privacypagina.
-- De privacypagina is een vaste pagina met placeholders; definitieve teksten laten controleren door iemand met juridische kennis.
+- De vaste privacypagina staat op /privacy/index.html met placeholderblokken; definitieve teksten laten controleren door iemand met juridische kennis.
 
 ## Fonts en iconen
 
@@ -96,7 +96,7 @@ Dit bestand is de bron van waarheid voor alle AI-tools die aan deze repo werken 
 - Geen CDN-afhankelijkheden.
 - Toegankelijkheid: skip-link direct na body (href naar id="main" op main), tekstcontrast ruim boven 3:1, randen: decoratief = --color-border, betekenisdragend = --color-border-strong, prefers-reduced-motion respecteren, zichtbare focusstijlen.
 - SEO: JSON-LD-blokken (LocalBusiness en FAQPage) uit dezelfde placeholders vullen als de FAQ-sectie.
-- Eén placeholder-notatie: alles tussen [ ]. Vaste lijst die [placeholder] blijft tot de opdrachtgever het aanlevert: bedrijfsgegevens, tweede taal en taalwissel-teksten, dienstnamen en FAQ-inhoud, formuliervelden, eigen fonts, FAQ-openstand bij start. Vóór go-live levert zoeken op [ en op "voorbeeld" in de sitebestanden niets meer op (AGENTS.md en NOVAMIRA.md vallen erbuiten).
+- Eén placeholder-notatie: alles tussen [ ]. Vaste lijst die [placeholder] blijft tot de opdrachtgever het aanlevert: bedrijfsgegevens, tweede taal en taalwissel-teksten, dienstnamen en FAQ-inhoud, formuliervelden, privacyteksten, eigen fonts, FAQ-openstand bij start. Vóór go-live levert zoeken op [ en op "voorbeeld" in de sitebestanden niets meer op (AGENTS.md en NOVAMIRA.md vallen erbuiten).
 
 ## Go-live-checklist
 
@@ -110,7 +110,7 @@ Dit bestand is de bron van waarheid voor alle AI-tools die aan deze repo werken 
 ## Werkwijze
 
 - Eén klus = één branch; merge pas naar main na controle.
-- De readme-branch bevat alleen documentatie en demo; sitemap.xml.example, _redirects.example, .clinerules, .vscode/tasks.json en .github/ISSUE_TEMPLATE (issue-sjablonen) bestaan bewust alleen op main en worden niet gesynchroniseerd. De zeven gesyncte bestanden (css/style.css, 404.html, .pages.yml.example, llm.txt, AGENTS.md, NOVAMIRA.md, robots.txt) zijn identiek tussen de branches.
+- De readme-branch bevat alleen documentatie en demo; sitemap.xml.example, _redirects.example, .clinerules, .vscode/tasks.json, _headers, .devcontainer, .cursor, .github (copilot-instructions, issue-sjablonen, pull request-sjabloon) en /privacy/index.html bestaan bewust alleen op main en worden niet gesynchroniseerd. De negen gesyncte bestanden (css/style.css, 404.html, .pages.yml.example, llm.txt, AGENTS.md, NOVAMIRA.md, robots.txt, favicon.svg, .gitignore) zijn identiek tussen de branches.
 - Eerst een audit (alleen rapporteren), daarna een fix met diff per wijziging; niets pushen zonder akkoord.
 - Nooit twee AI-tools tegelijk actief op dezelfde repo.
 
