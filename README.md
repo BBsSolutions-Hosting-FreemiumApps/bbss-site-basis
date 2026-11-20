@@ -13,6 +13,7 @@ De basis volgt drie pijlers (CrocoBuilder-ready):
 ## Structuur, bestand voor bestand
 
 - **index.html** — semantische one-pager (hero, diensten, over, FAQ als native details/summary, contact). Vervang de placeholders tussen [blokhaken] door de echte content.
+- **/privacy/index.html** — vaste privacypagina met placeholderblokken; de footerlink staat standaard op /privacy.
 - **css/style.css** — één centraal stijlblad: :root-variabelen bovenaan, BEM-classes (blok__element--modifier), basisstijlen voor header/nav/hero/secties/kaarten/FAQ/knoppen/footer.
 - **AGENTS.md** — de code-standaard als bron van waarheid voor alle AI-tools (zie hieronder).
 - **.github/copilot-instructions.md** en **.cursor/rules/** — verwijzen alleen naar AGENTS.md; regels wijzig je dus op één plek.
