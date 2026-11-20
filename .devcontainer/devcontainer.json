@@ -1,5 +1,5 @@
 {
-  "name": "BBs Site Template",
+  "name": "BBs Site-basis",
   "image": "mcr.microsoft.com/devcontainers/base:1-ubuntu-24.04",
   "forwardPorts": [8000],
   "portsAttributes": {
