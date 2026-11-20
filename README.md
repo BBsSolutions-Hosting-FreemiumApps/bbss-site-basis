@@ -1,4 +1,4 @@
-# BBs Site Template — volledige documentatie
+# BBs Site-basis — volledige documentatie
 
 Dit is het uitgebreide dossier van het starter-template voor BBs HTML-sites. De korte gebruiksaanwijzing staat op **main**; deze docs-branch (readme) houdt nieuwe sites schoon, want **Use this template kopieert alleen de default branch**.
 
@@ -23,7 +23,7 @@ De basis volgt drie pijlers (CrocoBuilder-ready):
 
 ## Nieuwe site starten, stap voor stap
 
-1. Op de template-repo: **Use this template** -> repo vernoemen naar klant of site.
+1. Op deze repo (bbss-site-basis): **Use this template** -> repo vernoemen naar klant of site.
 2. Repo naar Cloudflare Pages: Dashboard -> Workers & Pages -> Create -> Pages -> Connect to Git. Build-commando: geen; output-map: leeg (platte HTML). Production branch: main.
 3. Elke branch of PR krijgt automatisch een preview-URL; alleen main gaat naar productie.
 4. Custom domein: in de Cloudflare DNS een CNAME naar [project].pages.dev, of de domein-koppeling in het Pages-project.
