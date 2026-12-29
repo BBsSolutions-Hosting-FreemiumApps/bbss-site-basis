@@ -6,7 +6,8 @@ Nieuwe site of klant: klik **Use this template** bovenaan en noem de repo naar d
 
 ## Snelstart
 
-![Uploading image.png…]()
+![Preview](preview.png)
+
 
 
 
